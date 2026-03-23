@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kind-parvati-eb5fefcf60-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: kind-parvati-eb5fefcf60
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
